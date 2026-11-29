@@ -37,7 +37,7 @@
 {{- $item := dict
   "title" $title
   "imageBanner" $finalImgURL
-  "banertype" $banertype
+  "category" $banertype
 -}}
 
     {{- /* hi_title only when available */ -}}
