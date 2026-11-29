@@ -39,7 +39,13 @@
   "imageBanner" $finalImgURL
   "category" $banertype
 -}}
-
+{{- /* Add link only when available */ -}}
+{{- with .Params.link -}}
+  {{- $link := strings.TrimSpace (printf "%v" .) -}}
+  {{- if ne $link "" -}}
+    {{- $item = merge $item (dict "link" $link) -}}
+  {{- end -}}
+{{- end -}}
     {{- /* hi_title only when available */ -}}
     {{- with .Params.hi_title -}}
       {{- $hiTitle := strings.TrimSpace (printf "%v" .) -}}
