@@ -6,7 +6,7 @@
     <description>Recent content on Yojna Portal Posters</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 22 Oct 2026 17:07:45 +0530</lastBuildDate>
+    <lastBuildDate>Thu, 22 Oct 2026 17:50:36 +0530</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Aatishwaji Lisense Online Apply</title>
@@ -937,6 +937,13 @@
       <link>http://localhost:1313/social-update.json</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/social-update.json</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Test Poster</title>
+      <link>http://localhost:1313/document/test-baner/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/document/test-baner/</guid>
       <description></description>
     </item>
   </channel>

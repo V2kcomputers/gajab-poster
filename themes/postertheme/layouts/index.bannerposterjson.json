@@ -1,0 +1,56 @@
+
+{{- $banners := slice -}}
+
+{{- range .Site.RegularPages -}}
+  {{- $rawImg := "" -}}
+
+  {{- with .Params.imagePoster -}}
+    {{- $rawImg = strings.TrimSpace (printf "%v" .) -}}
+  {{- end -}}
+
+  {{- /* Sirf imagePoster wali posts */ -}}
+  {{- if and (ne $rawImg "") (ne $rawImg "<nil>") -}}
+
+    {{- $finalImgURL := $rawImg -}}
+
+    {{- /* Remote image fetch */ -}}
+    {{- if hasPrefix $rawImg "http" -}}
+      {{- with try (resources.GetRemote $rawImg) -}}
+        {{- with .Err -}}
+          {{- warnf "Poster image fetch error on %s: %s" $.RelPermalink . -}}
+        {{- else with .Value -}}
+          {{- $cachedImg := . | fingerprint -}}
+          {{- $finalImgURL = $cachedImg.Permalink -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- /* Default banertype = by */ -}}
+    {{- $banertype := strings.TrimSpace (printf "%v" (.Params.banertype | default "")) -}}
+    {{- if eq $banertype "" -}}
+      {{- $banertype = "by" -}}
+    {{- end -}}
+
+   {{- /* Title Priority: Headline > seo_title > Title */ -}}
+{{- $title := .Params.Headline | default .Params.seo_title | default .Title -}}
+
+{{- $item := dict
+  "title" $title
+  "imageBanner" $finalImgURL
+  "banertype" $banertype
+-}}
+
+    {{- /* hi_title only when available */ -}}
+    {{- with .Params.hi_title -}}
+      {{- $hiTitle := strings.TrimSpace (printf "%v" .) -}}
+      {{- if ne $hiTitle "" -}}
+        {{- $item = merge $item (dict "hi_title" $hiTitle) -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $banners = $banners | append $item -}}
+
+  {{- end -}}
+{{- end -}}
+
+{{- $banners | jsonify (dict "indent" " ") -}}

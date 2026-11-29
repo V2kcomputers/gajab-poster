@@ -3,13 +3,13 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/aatishwaji-lisense-online-apply/</loc>
-    <lastmod>2026-10-22T17:07:45+05:30</lastmod>
+    <lastmod>2026-10-22T17:50:36+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/mp/</loc>
-    <lastmod>2026-10-22T17:07:45+05:30</lastmod>
+    <lastmod>2026-10-22T17:50:36+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-10-22T17:07:45+05:30</lastmod>
+    <lastmod>2026-10-22T17:50:36+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/patte-khasra-ekyc-mp/</loc>
     <lastmod>2026-09-20T18:38:52+05:30</lastmod>
@@ -486,6 +486,8 @@
   </url><url>
     <loc>http://localhost:1313/social-update.json</loc>
     <lastmod>2026-08-22T18:11:23+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/document/test-baner/</loc>
   </url><url>
     <loc>http://localhost:1313/webstories/</loc>
     <lastmod>2026-06-20T20:06:17+05:30</lastmod>
