@@ -3,13 +3,20 @@ languageCode = 'en-us'
 title = 'Yojna Portal Posters'
 theme = "postertheme"
 enableGitInfo = true
+
+
+
 [outputFormats.bannerposterJSON]
 mediaType = "application/json"
 baseName = "posters"
 isPlainText = true
 notAlternative = true
-
+[outputFormats.UsefulLinksJSON]
+  mediaType = "application/json"
+  baseName = "useful-links"
+  isPlainText = true
+  notAlternative = true
 [outputs]
-  home = ["HTML", "JSON", "RSS", "bannerposterJSON" ]
+  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON" ]
   page = ["HTML", "JSON"]
 

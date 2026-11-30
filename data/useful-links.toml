@@ -1,0 +1,23 @@
+[[items]]
+title = "Useful Links"
+hi_title = "उपयोगी लिंक"
+icon = "https://yojanaportal.com/icons/default2.svg"
+links = "https://yojnaportal.com/important-updates/"
+
+[[items]]
+title = "Admit Cards"
+hi_title = "प्रवेश पत्र "
+icon = "https://yojanaportal.com/icons/aadhaar2.svg"
+links = "https://yojanaportal.com/admit-card/"
+
+[[items]]
+title = "Results"
+hi_title = "परीक्षा परिणाम"
+icon = "https://yojanaportal.com/icons/certificate.svg"
+links = "https://yojanaportal.com/results/"
+
+[[items]]
+title = "Results"
+hi_title = "परीक्षा परिणाम"
+icon = "https://yojanaportal.com/icons/latest-update.svg"
+links = "https://yojanaportal.com/most-useful-links/"

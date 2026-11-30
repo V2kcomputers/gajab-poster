@@ -1,0 +1,13 @@
+{{- $list := slice -}}
+{{- with (index site.Data "useful-links") -}}
+  {{- $items := .items | default .links | default . -}}
+  {{- range $items -}}
+    {{- $list = $list | append (dict
+      "title" (.title | default "")
+      "hi_title" (.hi_title | default .title | default "")
+      "icon" (.icon | default "")
+      "links" (.links | default "")
+    ) -}}
+  {{- end -}}
+{{- end -}}
+{{- $list | jsonify (dict "indent" "  ") -}}
