@@ -204,4 +204,22 @@
     "nameSize": 1.1,
     "subSize": 1.0
   }
+  {
+  "id": "d1_gold_line",
+  "name": "Gold Line Classic",
+  "styleType": "starburst_leaf",
+  "font": "Poppins",
+  "imgbg": "",
+  "bgColor": "#FFFFFF",
+  "bgGradient": "linear-gradient(90deg, #7F1D1D 0%, #B91C1C 100%)",
+  "accentColor": "#FED4A4",
+  "textStyle": "3d",
+  "textColor": "#FFFFFF",
+  "strokeColor": "#FFF9F5",
+  "subColor": "#FDCD21",
+  "align": "left",
+  "subAlign": "left",
+  "nameSize": 1.45,
+  "subSize": 1.2
+}
 ]
