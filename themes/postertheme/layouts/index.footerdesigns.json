@@ -1,0 +1,1 @@
+{{- site.Data.footer_designs | jsonify (dict "indent" "  ") -}}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "design_1",
+    "name": "3D Gold Curve",
+    "font": "Rozha One",
+    "imgbg": "https://poster.yojnaportal.com/bg-red-gold.jpg",
+    "shape": "curve",
+    "textStyle": "3d",
+    "textColor": "#FDE047",
+    "subColor": "#FFFFFF"
+  },
+  {
+    "id": "design_2",
+    "name": "Colorful Wave",
+    "font": "Poppins",
+    "imgbg": "",
+    "shape": "wave",
+    "textStyle": "colorful",
+    "bgColor": "#FFFFFF",
+    "subColor": "#334155"
+  },
+  {
+    "id": "design_3",
+    "name": "Pill Badge",
+    "font": "Tiro Devanagari Hindi",
+    "imgbg": "https://poster.yojnaportal.com/bg-blue.jpg",
+    "shape": "pill",
+    "textStyle": "normal",
+    "textColor": "#FFFFFF",
+    "subColor": "#E2E8F0"
+  }
+]

@@ -11,12 +11,20 @@ mediaType = "application/json"
 baseName = "posters"
 isPlainText = true
 notAlternative = true
+
 [outputFormats.UsefulLinksJSON]
   mediaType = "application/json"
   baseName = "useful-links"
   isPlainText = true
   notAlternative = true
+
+  [outputFormats.FooterDesigns]
+  mediaType = "application/json"
+  baseName = "poster-footer-degine"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON" ]
+  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON", "FooterDesigns" ]
   page = ["HTML", "JSON"]
 
