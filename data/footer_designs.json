@@ -222,4 +222,22 @@
   "nameSize": 1.45,
   "subSize": 1.2
 }
+{
+  "id": "Dual Split",
+  "name": "Green Classic",
+  "styleType": "dual_split",
+  "font": "Poppins",
+  "imgbg": "",
+  "bgColor": "#FFFFFF",
+  "bgGradient": "",
+  "accentColor": "#005C1F",
+  "textStyle": "bubble",
+  "textColor": "#094E04",
+  "strokeColor": "#B45309",
+  "subColor": "#1E293B",
+  "align": "left",
+  "subAlign": "left",
+  "nameSize": 1.2,
+  "subSize": 1.35
+}
 ]
