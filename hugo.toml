@@ -24,7 +24,31 @@ notAlternative = true
   isPlainText = true
   notAlternative = true
 
+    [outputFormats.AffiliateAds]
+  mediaType = "application/json"
+  baseName = "affiliate-ads"
+  isPlainText = true
+  notAlternative = true
+
+    [outputFormats.Affiliatehtml]
+  mediaType = "application/json"
+  baseName = "affiliate"
+  isPlainText = true
+  notAlternative = true
+
+   [outputFormats.channel]
+  mediaType = "application/json"
+  baseName = "channel"
+  isPlainText = true
+  notAlternative = true
+
+   [outputFormats.SocialUpdate]
+  mediaType = "application/json"
+  baseName = "social-update"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON", "FooterDesigns" ]
+  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON", "FooterDesigns", "AffiliateAds", "Affiliatehtml", "channel", "SocialUpdate"]
   page = ["HTML", "JSON"]
 
