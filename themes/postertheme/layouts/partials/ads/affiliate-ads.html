@@ -1,8 +1,12 @@
+
 {{/*
     ============================================================
-    YOJNA PORTAL - Pure Hugo 1:1 Affiliate Ad Partial (Zero JS)
+    YOJNA PORTAL - Pure Hugo Affiliate Ad Partial
     - Full-card clickable
     - Fluid / Container-adaptive
+    - Remote & Local Image Support
+    - Local WebP Processing
+    - Zero JavaScript
     ============================================================
 */}}
 
@@ -15,6 +19,7 @@
   {{- range . -}}
     {{- if .active -}}
       {{- $isValid := false -}}
+
       {{- if .expire -}}
         {{- if (time .expire).After $now -}}
           {{- $isValid = true -}}
@@ -32,37 +37,46 @@
 
 {{/* 2. Select Random Ad & Process Image */}}
 {{- if gt (len $validAds) 0 -}}
+
   {{- $selectedAd := index (shuffle $validAds) 0 -}}
+
   {{- $rawImage := or $selectedAd.imageBanner $selectedAd.image -}}
   {{- $targetLink := or $selectedAd.link $selectedAd.website "#" -}}
   {{- $title := default "Special Offer" $selectedAd.title -}}
   {{- $buttonText := default "View Offer" $selectedAd.button -}}
 
-  {{/* Hugo Image Processing */}}
+  {{/* 3. Image Processing */}}
   {{- $img := false -}}
   {{- $finalImageURL := $rawImage -}}
 
   {{- if $rawImage -}}
-    {{- $isRemote := or (hasPrefix $rawImage "http://") (hasPrefix $rawImage "https://") -}}
 
-    {{- if $isRemote -}}
-      {{- $remoteRes := try (resources.GetRemote $rawImage) -}}
-      {{- with $remoteRes.Err -}}
-        {{- warnf "Affiliate ad image fetch failed (%s): %s" $rawImage . -}}
-      {{- else -}}
-        {{- $img = $remoteRes.Value -}}
-      {{- end -}}
-    {{- else -}}
+    {{- $isRemote := or
+      (hasPrefix $rawImage "http://")
+      (hasPrefix $rawImage "https://")
+    -}}
+
+    {{/* Remote Images: Use Original URL */}}
+    {{- if not $isRemote -}}
+
+      {{/* Local Images: Hugo Resources */}}
       {{- $img = resources.Get $rawImage -}}
-    {{- end -}}
 
-    {{- if and $img (ne $img.MediaType.SubType "svg") -}}
-      {{- $webp := $img.Process "fill 500x500 webp q85" -}}
-      {{- $finalImageURL = $webp.RelPermalink -}}
+      {{- with $img -}}
+
+        {{- if ne .MediaType.SubType "svg" -}}
+          {{- $webp := .Process "fill 500x500 webp q85" -}}
+          {{- $finalImageURL = $webp.RelPermalink -}}
+        {{- end -}}
+
+      {{- else -}}
+        {{- warnf "Affiliate ad image not found: %s" $rawImage -}}
+      {{- end -}}
+
     {{- end -}}
   {{- end -}}
 
-  <!-- Full Clickable Card Anchor -->
+  <!-- Full Clickable Card -->
   <a
     class="yp-affiliate-ad"
     href="{{ $targetLink | safeURL }}"
@@ -72,21 +86,26 @@
 
     <!-- 1:1 Square Media Area -->
     <div class="yp-affiliate-ad__banner">
-      <img
-        class="yp-affiliate-ad__image"
-        src="{{ $finalImageURL | safeURL }}"
-        width="500"
-        height="500"
-        alt="{{ $title }}"
-        loading="lazy"
-        decoding="async"
-        referrerpolicy="no-referrer">
+
+      {{- if $finalImageURL -}}
+        <img
+          class="yp-affiliate-ad__image"
+          src="{{ $finalImageURL | safeURL }}"
+          width="500"
+          height="500"
+          alt="{{ $title }}"
+          loading="lazy"
+          decoding="async"
+          referrerpolicy="no-referrer">
+      {{- end -}}
 
       <span class="yp-affiliate-ad__label">Sponsored</span>
+
     </div>
 
     <!-- Content Area -->
     <div class="yp-affiliate-ad__content">
+
       {{- with $selectedAd.title -}}
         <h3 class="yp-affiliate-ad__title">{{ . }}</h3>
       {{- end -}}
@@ -95,16 +114,17 @@
         <p class="yp-affiliate-ad__desc">{{ . }}</p>
       {{- end -}}
 
-      <!-- Styled Button Element (Visual Only) -->
+      <!-- Visual Button -->
       <span class="yp-affiliate-ad__button" aria-hidden="true">
         {{ $buttonText }}
       </span>
+
     </div>
 
   </a>
 
 <style>
-/* Base container takes 100% of parent's width & height */
+/* Main Card */
 .yp-affiliate-ad {
   display: flex;
   flex-wrap: wrap;
@@ -126,7 +146,7 @@
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
 }
 
-/* 1:1 Aspect Ratio Banner */
+/* Square Banner */
 .yp-affiliate-ad__banner {
   position: relative;
   flex: 1 1 200px;
@@ -149,6 +169,7 @@
   transform: scale(1.04);
 }
 
+/* Sponsored Label */
 .yp-affiliate-ad__label {
   position: absolute;
   top: 8px;
@@ -163,7 +184,7 @@
   backdrop-filter: blur(4px);
 }
 
-/* Text Content Area */
+/* Content */
 .yp-affiliate-ad__content {
   flex: 2 1 200px;
   padding: 16px;
@@ -189,7 +210,7 @@
   color: #4b5563;
 }
 
-/* Button Appearance */
+/* Button */
 .yp-affiliate-ad__button {
   align-self: flex-start;
   display: inline-flex;
@@ -209,8 +230,9 @@
   background: #2563eb;
 }
 
-/* Dark Mode Support */
+/* Dark Mode */
 @media (prefers-color-scheme: dark) {
+
   .yp-affiliate-ad {
     background: #1f2937;
     border-color: rgba(255, 255, 255, 0.1);
@@ -236,6 +258,8 @@
   .yp-affiliate-ad:hover .yp-affiliate-ad__button {
     background: #60a5fa;
   }
+
 }
 </style>
+
 {{- end -}}
