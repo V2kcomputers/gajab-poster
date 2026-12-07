@@ -241,4 +241,22 @@
     "nameSize": 1.2,
     "subSize": 1.35
   }
+  {
+  "id": "design_25_386",
+  "name": "double frame orange 25",
+  "styleType": "double_frame",
+  "font": "Poppins",
+  "imgbg": "",
+  "bgColor": "#FFFFFF",
+  "bgGradient": "",
+  "accentColor": "#FF7B00",
+  "textStyle": "colorful",
+  "textColor": "#11DE02",
+  "strokeColor": "#06560F",
+  "subColor": "#334155",
+  "align": "left",
+  "subAlign": "left",
+  "nameSize": 1,
+  "subSize": 1
+}
 ]
