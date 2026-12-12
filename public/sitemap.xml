@@ -2,14 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/cybercafe-new-rate-list-2027/</loc>
-    <lastmod>2026-12-07T19:06:59+05:30</lastmod>
+    <loc>http://localhost:1313/exams/</loc>
+    <lastmod>2026-12-12T12:58:50+05:30</lastmod>
   </url><url>
-    <loc>http://localhost:1313/service/</loc>
-    <lastmod>2026-12-07T19:06:59+05:30</lastmod>
+    <loc>http://localhost:1313/upsc-nda-2027/</loc>
+    <lastmod>2026-12-12T12:58:50+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-07T19:06:59+05:30</lastmod>
+    <lastmod>2026-12-12T12:58:50+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/cybercafe-new-rate-list-2027/</loc>
+    <lastmod>2026-12-07T19:14:20+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/service/</loc>
+    <lastmod>2026-12-07T19:14:20+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/aatishwaji-lisense-online-apply/</loc>
     <lastmod>2026-10-22T17:50:36+05:30</lastmod>
@@ -234,9 +240,6 @@
     <lastmod>2026-05-18T10:15:50+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/ctet-sep-2026/</loc>
-    <lastmod>2026-05-17T18:40:59+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/exams/</loc>
     <lastmod>2026-05-17T18:40:59+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/mptaas-profile-panjiyan-banner/</loc>
