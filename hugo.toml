@@ -41,6 +41,12 @@ notAlternative = true
   baseName = "channel"
   isPlainText = true
   notAlternative = true
+  
+  [outputFormats.QoutesUpdateJSON]
+  mediaType = "application/json"
+  baseName = "qoutes-update"
+  isPlainText = true
+  notAlternative = true
 
    [outputFormats.SocialUpdate]
   mediaType = "application/json"
@@ -49,6 +55,6 @@ notAlternative = true
   notAlternative = true
 
 [outputs]
-  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON", "FooterDesigns", "AffiliateAds", "Affiliatehtml", "channel", "SocialUpdate"]
+  home = ["HTML", "JSON", "RSS", "bannerposterJSON", "UsefulLinksJSON", "FooterDesigns", "AffiliateAds", "Affiliatehtml", "channel", "SocialUpdate", "QoutesUpdateJSON"]
   page = ["HTML", "JSON"]
 

@@ -1,0 +1,40 @@
+{{- $data := index site.Data "qoutes-update" -}}
+{{- $rawList := slice -}}
+{{- if $data -}}
+  {{- if $data.quotes -}}
+    {{- $rawList = $data.quotes -}}
+  {{- else if $data.qoutes -}}
+    {{- $rawList = $data.qoutes -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $out := slice -}}
+{{- range $idx, $item := $rawList -}}
+  {{- $obj := dict -}}
+  {{- with $item.id -}}
+    {{- $obj = merge $obj (dict "id" (string .)) -}}
+  {{- else -}}
+    {{- $obj = merge $obj (dict "id" (printf "q%d" (add $idx 1))) -}}
+  {{- end -}}
+  {{- with $item.text -}}
+    {{- $obj = merge $obj (dict "text" .) -}}
+  {{- end -}}
+  {{- with $item.hi_text -}}
+    {{- $obj = merge $obj (dict "hi_text" .) -}}
+  {{- end -}}
+  {{- with $item.author -}}
+    {{- $obj = merge $obj (dict "author" .) -}}
+  {{- end -}}
+  {{- with $item.hi_author -}}
+    {{- $obj = merge $obj (dict "hi_author" .) -}}
+  {{- end -}}
+  {{- with $item.category -}}
+    {{- $obj = merge $obj (dict "category" .) -}}
+  {{- end -}}
+  {{- with $item.hi_category -}}
+    {{- $obj = merge $obj (dict "hi_category" .) -}}
+  {{- end -}}
+  {{- $out = $out | append $obj -}}
+{{- end -}}
+
+{{- $out | jsonify (dict "indent" "  ") -}}

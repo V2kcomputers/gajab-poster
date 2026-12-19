@@ -1,0 +1,494 @@
+[[quotes]]
+id = "q1"
+text = "Small steps taken consistently every morning eventually turn into remarkable achievements."
+hi_text = "हर सुबह लगातार उठाए गए छोटे कदम एक दिन बड़ी उपलब्धियों में बदल जाते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Inspiration"
+hi_category = "प्रेरणा"
+
+[[quotes]]
+id = "q2"
+text = "Your calm mind is your strongest tool when facing difficult situations."
+hi_text = "कठिन परिस्थितियों का सामना करते समय आपका शांत मन ही आपका सबसे बड़ा हथियार है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Wisdom"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q3"
+text = "Hard work builds the bridge between your present dreams and future reality."
+hi_text = "कड़ी मेहनत आपके वर्तमान सपनों और भविष्य की हकीकत के बीच का पुल बनाती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Success"
+hi_category = "सफलता"
+
+[[quotes]]
+id = "q4"
+text = "A fresh sunrise brings new energy; use it to finish what you postponed yesterday."
+hi_text = "हर नया सूर्योदय नई ऊर्जा लाता है; इसका उपयोग उन कामों को पूरा करने में करें जिन्हें आपने कल पर टाला था।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Good Morning"
+hi_category = "सुप्रभात"
+
+[[quotes]]
+id = "q5"
+text = "True education teaches us not only how to earn, but also how to respect others."
+hi_text = "सच्ची शिक्षा हमें केवल कमाना नहीं, बल्कि दूसरों का सम्मान करना भी सिखाती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Education"
+hi_category = "शिक्षा"
+
+[[quotes]]
+id = "q6"
+text = "Patience during tough days prepares you for the responsibilities of better days."
+hi_text = "बुरे दिनों में रखा गया धैर्य आपको अच्छे दिनों की जिम्मेदारियों के लिए तैयार करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Life"
+hi_category = "जीवन"
+
+[[quotes]]
+id = "q7"
+text = "Stop comparing your beginning with someone else's middle chapter."
+hi_text = "अपनी शुरुआत की तुलना किसी और के मध्य अध्याय से करना बंद करें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Self Improvement"
+hi_category = "आत्म सुधार"
+
+[[quotes]]
+id = "q8"
+text = "Honesty may feel slow in the short term, yet it builds lasting trust over time."
+hi_text = "ईमानदारी थोड़े समय के लिए धीमी लग सकती है, लेकिन समय के साथ यही स्थायी विश्वास बनाती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Values"
+hi_category = "संस्कार"
+
+[[quotes]]
+id = "q9"
+text = "Every mistake is simply a practical lesson disguised as a temporary setback."
+hi_text = "हर गलती केवल एक अस्थायी बाधा के रूप में छिपा हुआ व्यावहारिक सबक है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Learning"
+hi_category = "सीख"
+
+[[quotes]]
+id = "q10"
+text = "Start the day with gratitude, and half of your worries lose their weight."
+hi_text = "दिन की शुरुआत आभार के साथ करें, आपकी आधी चिंताएँ अपना बोझ खो देंगी।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Good Morning"
+hi_category = "सुप्रभात"
+
+[[quotes]]
+id = "q11"
+text = "Discipline is choosing what you need most over what you want right now."
+hi_text = "अनुशासन का अर्थ है कि अभी जो अच्छा लगे उसकी जगह उस चीज़ को चुनना जिसकी सबसे ज़्यादा ज़रूरत है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Discipline"
+hi_category = "अनुशासन"
+
+[[quotes]]
+id = "q12"
+text = "Kind words cost nothing, yet they can brighten someone's entire week."
+hi_text = "मीठे शब्दों की कोई कीमत नहीं होती, फिर भी वे किसी का पूरा सप्ताह रोशन कर सकते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Values"
+hi_category = "संस्कार"
+
+[[quotes]]
+id = "q13"
+text = "Focus on progress each week instead of waiting for perfection on day one."
+hi_text = "पहले दिन पूर्णता का इंतज़ार करने के बजाय हर सप्ताह होने वाली प्रगति पर ध्यान दें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Success"
+hi_category = "सफलता"
+
+[[quotes]]
+id = "q14"
+text = "Time given to reading and learning never goes to waste."
+hi_text = "पढ़ने और सीखने में दिया गया समय कभी व्यर्थ नहीं जाता।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Education"
+hi_category = "शिक्षा"
+
+[[quotes]]
+id = "q15"
+text = "When you keep your goals clear, distractions naturally lose their power."
+hi_text = "जब आपके लक्ष्य स्पष्ट होते हैं, तो भटकाव स्वाभाविक रूप से अपना असर खो देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Focus"
+hi_category = "एकाग्रता"
+
+[[quotes]]
+id = "q16"
+text = "Respecting elders preserves the wisdom that books often leave out."
+hi_text = "बड़ों का सम्मान उस ज्ञान को सुरक्षित रखता है जो अक्सर किताबों में नहीं मिलता।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Values"
+hi_category = "संस्कार"
+
+[[quotes]]
+id = "q17"
+text = "Real courage is continuing forward even when the outcome is not yet visible."
+hi_text = "सच्चा साहस तब भी आगे बढ़ते रहना है जब परिणाम अभी दिखाई न दे रहा हो।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Inspiration"
+hi_category = "प्रेरणा"
+
+[[quotes]]
+id = "q18"
+text = "A peaceful home is built with patience, listening, and mutual respect."
+hi_text = "एक शांत और सुखी घर धैर्य, सुनने की क्षमता और आपसी सम्मान से बनता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Family"
+hi_category = "परिवार"
+
+[[quotes]]
+id = "q19"
+text = "Your daily habits quietly write the story of your next five years."
+hi_text = "आपकी रोज़ाना की आदतें चुपचाप आपके अगले पाँच वर्षों की कहानी लिखती हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Habits"
+hi_category = "आदतें"
+
+[[quotes]]
+id = "q20"
+text = "Good morning! Let your efforts today speak louder than your plans."
+hi_text = "सुप्रभात! आज आपकी योजनाओं से ज़्यादा आपकी मेहनत को बोलने दें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Good Morning"
+hi_category = "सुप्रभात"
+
+[[quotes]]
+id = "q21"
+text = "Never let a temporary failure convince you that your journey is over."
+hi_text = "किसी अस्थायी असफलता को यह मत मानने दें कि आपकी यात्रा समाप्त हो गई है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Inspiration"
+hi_category = "प्रेरणा"
+
+[[quotes]]
+id = "q22"
+text = "Listening carefully is often wiser than speaking quickly."
+hi_text = "जल्दी बोलने से अक्सर ज़्यादा समझदारी ध्यान से सुनने में होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Wisdom"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q23"
+text = "Success feels sweeter when it is earned without hurting anyone along the way."
+hi_text = "सफलता तब और मीठी लगती है जब उसे बिना किसी को नुकसान पहुँचाए हासिल किया जाए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Success"
+hi_category = "सफलता"
+
+[[quotes]]
+id = "q24"
+text = "Take care of your health today; it is the foundation of every future goal."
+hi_text = "आज अपने स्वास्थ्य का ध्यान रखें; यही आपके हर भविष्य के लक्ष्य की नींव है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Health"
+hi_category = "स्वास्थ्य"
+
+[[quotes]]
+id = "q25"
+text = "Anger solves nothing; a thoughtful pause often saves both time and relationships."
+hi_text = "क्रोध से कुछ हल नहीं होता; एक समझदारी भरा ठहराव समय और रिश्ते दोनों बचा लेता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Peace"
+hi_category = "शांति"
+
+[[quotes]]
+id = "q26"
+text = "Even the longest road becomes manageable when you focus on one mile at a time."
+hi_text = "जब आप एक समय में केवल एक मील पर ध्यान देते हैं, तो सबसे लंबी सड़क भी आसान हो जाती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Focus"
+hi_category = "एकाग्रता"
+
+[[quotes]]
+id = "q27"
+text = "Helping someone without expecting anything in return brings quiet happiness."
+hi_text = "बिना किसी अपेक्षा के किसी की मदद करना मन को गहरा सुकून देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Values"
+hi_category = "संस्कार"
+
+[[quotes]]
+id = "q28"
+text = "A positive morning thought sets the tone for wise decisions all day."
+hi_text = "सुबह का एक सकारात्मक विचार पूरे दिन सही निर्णय लेने की दिशा तय करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Good Morning"
+hi_category = "सुप्रभात"
+
+[[quotes]]
+id = "q29"
+text = "Skills grow rapidly when you practice them even on days you feel unmotivated."
+hi_text = "कौशल तब तेज़ी से निखरता है जब आप उन दिनों में भी अभ्यास करते हैं जब मन नहीं करता।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Discipline"
+hi_category = "अनुशासन"
+
+[[quotes]]
+id = "q30"
+text = "Simplicity in living leaves more room for peace in thinking."
+hi_text = "रहने में सादगी रखने से सोच में शांति के लिए अधिक जगह बनती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Life"
+hi_category = "जीवन"
+
+[[quotes]]
+id = "q31"
+text = "Good friends remind you of your strengths when you temporarily forget them."
+hi_text = "सच्चे मित्र तब आपको आपकी ताकत याद दिलाते हैं जब आप स्वयं उसे भूलने लगते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Friendship"
+hi_category = "मित्रता"
+
+[[quotes]]
+id = "q32"
+text = "Save a portion of what you earn today to stay confident during tomorrow's needs."
+hi_text = "आज की कमाई का एक हिस्सा बचाकर रखें ताकि कल की ज़रूरतों में आत्मविश्वास बना रहे।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Wisdom"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q33"
+text = "Confidence grows every time you keep a small promise made to yourself."
+hi_text = "हर बार जब आप खुद से किया गया एक छोटा वादा निभाते हैं, तो आपका आत्मविश्वास बढ़ता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Self Improvement"
+hi_category = "आत्म सुधार"
+
+[[quotes]]
+id = "q34"
+text = "Do not rush your growth; strong trees always take seasons to build deep roots."
+hi_text = "अपनी प्रगति की जल्दबाज़ी न करें; मज़बूत पेड़ों की जड़ें गहरी होने में समय लगता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Life"
+hi_category = "जीवन"
+
+[[quotes]]
+id = "q35"
+text = "Respecting your own time teaches others to value it as well."
+hi_text = "अपने समय का सम्मान करना दूसरों को भी इसकी कद्र करना सिखाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Time"
+hi_category = "समय"
+
+[[quotes]]
+id = "q36"
+text = "Every difficult exam becomes easier when preparation begins early and stays steady."
+hi_text = "हर कठिन परीक्षा तब आसान हो जाती है जब तैयारी समय से पहले और लगातार की जाए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Education"
+hi_category = "शिक्षा"
+
+[[quotes]]
+id = "q37"
+text = "Speak clearly, act fairly, and let consistency build your reputation."
+hi_text = "स्पष्ट बोलें, निष्पक्ष कार्य करें और निरंतरता को अपनी पहचान बनाने दें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Values"
+hi_category = "संस्कार"
+
+[[quotes]]
+id = "q38"
+text = "Challenges do not arrive to stop you; they arrive to test how ready you are."
+hi_text = "चुनौतियाँ आपको रोकने के लिए नहीं, बल्कि यह परखने के लिए आती हैं कि आप कितने तैयार हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Inspiration"
+hi_category = "प्रेरणा"
+
+[[quotes]]
+id = "q39"
+text = "A fresh morning is nature's way of saying you have another chance to do better."
+hi_text = "एक नई सुबह प्रकृति का यह कहने का तरीका है कि आपके पास बेहतर करने का एक और अवसर है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Good Morning"
+hi_category = "सुप्रभात"
+
+[[quotes]]
+id = "q40"
+text = "True wealth is having good health, honest work, and a peaceful sleep at night."
+hi_text = "सच्ची संपत्ति अच्छा स्वास्थ्य, ईमानदार काम और रात को चैन की नींद है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Peace"
+hi_category = "शांति"
+
+[[quotes]]
+id = "q41"
+text = "Learn to pause and rest instead of quitting when the work feels heavy."
+hi_text = "जब काम भारी लगे तो हार मानने के बजाय थोड़ा रुककर आराम करना सीखें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Health"
+hi_category = "स्वास्थ्य"
+
+[[quotes]]
+id = "q42"
+text = "Clear priorities turn a busy day into a genuinely productive one."
+hi_text = "स्पष्ट प्राथमिकताएँ एक व्यस्त दिन को वास्तव में उपयोगी दिन में बदल देती हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Time"
+hi_category = "समय"
+
+[[quotes]]
+id = "q43"
+text = "Your manners introduce you long before your achievements ever do."
+hi_text = "आपका व्यवहार आपकी उपलब्धियों से बहुत पहले आपका परिचय करा देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Values"
+hi_category = "संस्कार"
+
+[[quotes]]
+id = "q44"
+text = "Small acts of cleanliness and order keep the mind focused and light."
+hi_text = "सफाई और व्यवस्था के छोटे-छोटे कदम मन को शांत और एकाग्र रखते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Habits"
+hi_category = "आदतें"
+
+[[quotes]]
+id = "q45"
+text = "Never be afraid to ask questions; curiosity is the starting point of wisdom."
+hi_text = "सवाल पूछने से कभी न डरें; जिज्ञासा ही ज्ञान का पहला कदम है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Learning"
+hi_category = "सीख"
+
+[[quotes]]
+id = "q46"
+text = "Consistent effort quietly outperforms sudden bursts of excitement."
+hi_text = "निरंतर प्रयास चुपचाप अचानक आने वाले जोश से बेहतर परिणाम देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Discipline"
+hi_category = "अनुशासन"
+
+[[quotes]]
+id = "q47"
+text = "Give your parents your time and patience; they are your earliest guides."
+hi_text = "अपने माता-पिता को अपना समय और धैर्य दें; वे आपके सबसे पहले मार्गदर्शक हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Family"
+hi_category = "परिवार"
+
+[[quotes]]
+id = "q48"
+text = "A calm response during an argument reveals real strength of character."
+hi_text = "बहस के दौरान शांत उत्तर देना आपके चरित्र की असली मजबूती दर्शाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Peace"
+hi_category = "शांति"
+
+[[quotes]]
+id = "q49"
+text = "Good work done quietly today prepares the ground for tomorrow's success."
+hi_text = "आज चुपचाप किया गया अच्छा काम कल की सफलता की ज़मीन तैयार करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Success"
+hi_category = "सफलता"
+
+[[quotes]]
+id = "q50"
+text = "Keep your circle positive; the company you keep shapes the thoughts you carry."
+hi_text = "अपनी संगति सकारात्मक रखें; आप जिन लोगों के साथ रहते हैं वे आपके विचारों को दिशा देते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Friendship"
+hi_category = "मित्रता"
+
+[[quotes]]
+id = "q51"
+text = "Every new skill you learn increases your independence and confidence."
+hi_text = "आपके द्वारा सीखा गया हर नया कौशल आपकी आत्मनिर्भरता और आत्मविश्वास को बढ़ाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Education"
+hi_category = "शिक्षा"
+
+[[quotes]]
+id = "q52"
+text = "Forgiving someone frees your own mind from carrying unnecessary weight."
+hi_text = "किसी को माफ करना आपके अपने मन को अनावश्यक बोझ से मुक्त कर देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Peace"
+hi_category = "शांति"
+
+[[quotes]]
+id = "q53"
+text = "Morning discipline creates space for a calmer and happier evening."
+hi_text = "सुबह का अनुशासन एक शांत और खुशनुमा शाम के लिए जगह बनाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Good Morning"
+hi_category = "सुप्रभात"
+
+[[quotes]]
+id = "q54"
+text = "True leadership begins with serving others and setting a steady example."
+hi_text = "सच्चा नेतृत्व दूसरों की सेवा करने और एक अच्छा उदाहरण पेश करने से शुरू होता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Wisdom"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q55"
+text = "Believe in steady improvement; you do not need to change everything in one day."
+hi_text = "निरंतर सुधार पर भरोसा रखें; आपको एक ही दिन में सब कुछ बदलने की ज़रूरत नहीं है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Self Improvement"
+hi_category = "आत्म सुधार"
