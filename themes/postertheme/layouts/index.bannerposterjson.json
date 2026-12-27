@@ -1,14 +1,18 @@
 
 {{- $banners := slice -}}
 
+{{- /* ==========================================
+     1. REGULAR HUGO POSTS
+========================================== */ -}}
+
 {{- range .Site.RegularPages -}}
+
   {{- $rawImg := "" -}}
 
   {{- with .Params.imagePoster -}}
     {{- $rawImg = strings.TrimSpace (printf "%v" .) -}}
   {{- end -}}
 
-  {{- /* Sirf imagePoster wali posts */ -}}
   {{- if and (ne $rawImg "") (ne $rawImg "<nil>") -}}
 
     {{- $finalImgURL := $rawImg -}}
@@ -25,28 +29,31 @@
       {{- end -}}
     {{- end -}}
 
-    {{- /* Default banertype = by */ -}}
-    {{- $banertype := strings.TrimSpace (printf "%v" (.Params.banertype | default "")) -}}
-    {{- if eq $banertype "" -}}
-      {{- $banertype = "by" -}}
+    {{- /* Category */ -}}
+    {{- $banertype := strings.TrimSpace (printf "%v" (.Params.banertype | default "by")) -}}
+
+    {{- /* Title Priority */ -}}
+    {{- $title := .Params.Headline | default .Params.seo_title | default .Title -}}
+
+    {{- /* Sorting timestamp */ -}}
+    {{- $sortDate := .Date.Unix -}}
+
+    {{- $item := dict
+      "title" $title
+      "imageBanner" $finalImgURL
+      "category" $banertype
+      "sortDate" $sortDate
+    -}}
+
+    {{- /* Optional link */ -}}
+    {{- with .Params.link -}}
+      {{- $link := strings.TrimSpace (printf "%v" .) -}}
+      {{- if ne $link "" -}}
+        {{- $item = merge $item (dict "link" $link) -}}
+      {{- end -}}
     {{- end -}}
 
-   {{- /* Title Priority: Headline > seo_title > Title */ -}}
-{{- $title := .Params.Headline | default .Params.seo_title | default .Title -}}
-
-{{- $item := dict
-  "title" $title
-  "imageBanner" $finalImgURL
-  "category" $banertype
--}}
-{{- /* Add link only when available */ -}}
-{{- with .Params.link -}}
-  {{- $link := strings.TrimSpace (printf "%v" .) -}}
-  {{- if ne $link "" -}}
-    {{- $item = merge $item (dict "link" $link) -}}
-  {{- end -}}
-{{- end -}}
-    {{- /* hi_title only when available */ -}}
+    {{- /* Optional Hindi title */ -}}
     {{- with .Params.hi_title -}}
       {{- $hiTitle := strings.TrimSpace (printf "%v" .) -}}
       {{- if ne $hiTitle "" -}}
@@ -57,6 +64,137 @@
     {{- $banners = $banners | append $item -}}
 
   {{- end -}}
+
 {{- end -}}
 
-{{- $banners | jsonify (dict "indent" " ") -}}
+
+{{- /* ==========================================
+     2. JOBS + SCHEMES TOML
+========================================== */ -}}
+
+{{- range $type := (slice "jobs" "schemes") -}}
+
+  {{- $file := printf "posters/%s" $type -}}
+
+  {{- with index site.Data.posters $type -}}
+
+    {{- $items := . -}}
+
+    {{- /* Support [[items]] structure */ -}}
+    {{- with .items -}}
+      {{- $items = . -}}
+    {{- end -}}
+
+    {{- range $items -}}
+
+      {{- /* Image */ -}}
+      {{- $rawImg := .imagePoster | default .imageBanner | default .image | default "" -}}
+      {{- $rawImg = strings.TrimSpace (printf "%v" $rawImg) -}}
+
+      {{- if and (ne $rawImg "") (ne $rawImg "<nil>") -}}
+
+        {{- $finalImgURL := $rawImg -}}
+
+        {{- /* Remote image fetch */ -}}
+        {{- if hasPrefix $rawImg "http" -}}
+          {{- with try (resources.GetRemote $rawImg) -}}
+            {{- with .Err -}}
+              {{- warnf "Poster image fetch error in %s: %s" $file . -}}
+            {{- else with .Value -}}
+              {{- $cachedImg := . | fingerprint -}}
+              {{- $finalImgURL = $cachedImg.Permalink -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+
+        {{- /* Title */ -}}
+        {{- $title := .Headline | default .seo_title | default .title | default .Title | default "" -}}
+
+        {{- /* Category */ -}}
+        {{- $banertype := .banertype | default $type -}}
+
+        {{- /* Optional ISO Date-Time */ -}}
+        {{- $dateValue := .date | default "" -}}
+
+        {{- $sortDate := int 0 -}}
+
+        {{- if ne (printf "%v" $dateValue) "" -}}
+
+          {{- with try (time.AsTime $dateValue) -}}
+            {{- with .Value -}}
+              {{- $sortDate = .Unix -}}
+            {{- end -}}
+          {{- end -}}
+
+        {{- end -}}
+
+        {{- /* Build item */ -}}
+        {{- $item := dict
+          "title" $title
+          "imageBanner" $finalImgURL
+          "category" $banertype
+          "sortDate" $sortDate
+        -}}
+
+        {{- /* Optional link */ -}}
+        {{- with .link -}}
+          {{- $link := strings.TrimSpace (printf "%v" .) -}}
+          {{- if ne $link "" -}}
+            {{- $item = merge $item (dict "link" $link) -}}
+          {{- end -}}
+        {{- end -}}
+
+        {{- /* Optional Hindi title */ -}}
+        {{- with .hi_title -}}
+          {{- $hiTitle := strings.TrimSpace (printf "%v" .) -}}
+          {{- if ne $hiTitle "" -}}
+            {{- $item = merge $item (dict "hi_title" $hiTitle) -}}
+          {{- end -}}
+        {{- end -}}
+
+        {{- $banners = $banners | append $item -}}
+
+      {{- end -}}
+
+    {{- end -}}
+
+  {{- end -}}
+
+{{- end -}}
+
+
+{{- /* ==========================================
+     3. SORT NEWEST FIRST
+========================================== */ -}}
+
+{{- $banners = sort $banners "sortDate" "desc" -}}
+
+
+{{- /* ==========================================
+     4. FINAL JSON OUTPUT
+     No date / time / sortDate
+========================================== */ -}}
+
+{{- $result := slice -}}
+
+{{- range $banners -}}
+
+  {{- $item := dict
+    "title" .title
+    "imageBanner" .imageBanner
+    "category" .category
+  -}}
+
+  {{- with .link -}}
+    {{- $item = merge $item (dict "link" .) -}}
+  {{- end -}}
+
+  {{- with .hi_title -}}
+    {{- $item = merge $item (dict "hi_title" .) -}}
+  {{- end -}}
+
+  {{- $result = $result | append $item -}}
+
+{{- end -}}
+
+{{- $result | jsonify (dict "indent" " ") -}}

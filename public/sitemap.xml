@@ -2,14 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/cm-kalyan-nidhi-16th-kisht/</loc>
-    <lastmod>2026-12-26T10:49:09+05:30</lastmod>
+    <loc>http://localhost:1313/cm-kisan-kalyan-nidhi-16th/</loc>
+    <lastmod>2026-12-26T16:22:21+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/mp/</loc>
-    <lastmod>2026-12-26T10:49:09+05:30</lastmod>
+    <lastmod>2026-12-26T16:22:21+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-26T10:49:09+05:30</lastmod>
+    <lastmod>2026-12-26T16:22:21+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/cm-kalyan-nidhi-16th-kisht/</loc>
+    <lastmod>2026-12-26T10:51:34+05:30</lastmod>
   </url><url>
     <loc>http://localhost:1313/jobs/</loc>
     <lastmod>2026-12-25T16:12:52+05:30</lastmod>
