@@ -943,3 +943,858 @@ author = "Unknown"
 hi_author = "अज्ञात"
 category = "Values"
 hi_category = "संस्कार"
+
+[[quotes]]
+id = "q106"
+text = "The value of a person is reflected in the lives they make better."
+hi_text = "किसी व्यक्ति का वास्तविक मूल्य इस बात से झलकता है कि वह दूसरों के जीवन को कितना बेहतर बनाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Humanity"
+hi_category = "मानवता"
+
+[[quotes]]
+id = "q107"
+text = "Do not let a difficult chapter make you forget that you are writing the whole story."
+hi_text = "जीवन का एक कठिन अध्याय आपको यह भूलने न दे कि पूरी कहानी अभी आप ही लिख रहे हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Life"
+hi_category = "जीवन"
+
+[[quotes]]
+id = "q108"
+text = "A little progress every day creates a big difference over time."
+hi_text = "हर दिन की थोड़ी सी प्रगति समय के साथ एक बड़ा बदलाव लाती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Growth"
+hi_category = "विकास"
+
+[[quotes]]
+id = "q109"
+text = "The strongest people are not those who never fall, but those who rise with new understanding."
+hi_text = "सबसे मजबूत वे नहीं होते जो कभी गिरते नहीं, बल्कि वे होते हैं जो हर बार नई समझ के साथ उठते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Strength"
+hi_category = "मजबूती"
+
+[[quotes]]
+id = "q110"
+text = "A meaningful conversation can change the direction of an entire day."
+hi_text = "एक सार्थक बातचीत पूरे दिन की दिशा बदल सकती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Communication"
+hi_category = "संवाद"
+
+[[quotes]]
+id = "q111"
+text = "Never allow temporary emotions to make permanent decisions."
+hi_text = "क्षणिक भावनाओं को कभी स्थायी फैसले लेने का आधार न बनने दें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Decision Making"
+hi_category = "निर्णय"
+
+[[quotes]]
+id = "q112"
+text = "The beauty of life lies in noticing the little things we usually overlook."
+hi_text = "जीवन की खूबसूरती उन छोटी-छोटी बातों को महसूस करने में है जिन्हें हम अक्सर नजरअंदाज कर देते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Happiness"
+hi_category = "खुशी"
+
+[[quotes]]
+id = "q113"
+text = "A person who keeps learning never runs out of opportunities to improve."
+hi_text = "जो व्यक्ति लगातार सीखता रहता है, उसके पास खुद को बेहतर बनाने के अवसर कभी खत्म नहीं होते।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Knowledge"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q114"
+text = "Do not make your happiness dependent on things you cannot control."
+hi_text = "अपनी खुशी को उन चीजों पर निर्भर न करें जिन्हें आप नियंत्रित नहीं कर सकते।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Happiness"
+hi_category = "खुशी"
+
+[[quotes]]
+id = "q115"
+text = "A thoughtful person values the truth even when it challenges their beliefs."
+hi_text = "समझदार व्यक्ति सत्य का सम्मान करता है, भले ही वह उसकी मान्यताओं को चुनौती देता हो।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Truth"
+hi_category = "सत्य"
+
+[[quotes]]
+id = "q116"
+text = "Your greatest competition should be the person you were yesterday."
+hi_text = "आपकी सबसे बड़ी प्रतिस्पर्धा उस व्यक्ति से होनी चाहिए जो आप कल थे।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Self Improvement"
+hi_category = "आत्म सुधार"
+
+[[quotes]]
+id = "q117"
+text = "A home becomes beautiful when its people feel heard and valued."
+hi_text = "घर तब खूबसूरत बनता है जब वहां रहने वाले हर व्यक्ति को सुना और सम्मानित महसूस होता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Family"
+hi_category = "परिवार"
+
+[[quotes]]
+id = "q118"
+text = "Do not judge a person's journey by the speed of their progress."
+hi_text = "किसी की यात्रा का मूल्यांकन उसकी प्रगति की गति देखकर मत कीजिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Understanding"
+hi_category = "समझ"
+
+[[quotes]]
+id = "q119"
+text = "A clear conscience is more valuable than a room full of applause."
+hi_text = "मन की सच्ची संतुष्टि तालियों से भरे कमरे से भी अधिक मूल्यवान होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Integrity"
+hi_category = "सच्चरित्रता"
+
+[[quotes]]
+id = "q120"
+text = "Every sunrise is an invitation to approach life with renewed hope."
+hi_text = "हर सूर्योदय जीवन को नई उम्मीद के साथ अपनाने का निमंत्रण देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Hope"
+hi_category = "उम्मीद"
+
+[[quotes]]
+id = "q121"
+text = "A good habit is a quiet friend that supports you every single day."
+hi_text = "अच्छी आदत एक ऐसे शांत मित्र की तरह है जो हर दिन आपका साथ देती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Habits"
+hi_category = "आदतें"
+
+[[quotes]]
+id = "q122"
+text = "The ability to accept change is an important part of growing wiser."
+hi_text = "बदलाव को स्वीकार करने की क्षमता अधिक समझदार बनने का एक महत्वपूर्ण हिस्सा है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Change"
+hi_category = "बदलाव"
+
+[[quotes]]
+id = "q123"
+text = "A sincere effort is never wasted, even when the result takes longer."
+hi_text = "ईमानदारी से किया गया प्रयास कभी व्यर्थ नहीं जाता, भले ही परिणाम आने में समय लगे।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Effort"
+hi_category = "प्रयास"
+
+[[quotes]]
+id = "q124"
+text = "The right company can encourage you to become a better version of yourself."
+hi_text = "अच्छी संगति आपको अपने बेहतर रूप में ढलने के लिए प्रेरित कर सकती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Company"
+hi_category = "संगति"
+
+[[quotes]]
+id = "q125"
+text = "A wise mind searches for solutions instead of collecting excuses."
+hi_text = "समझदार मन बहाने इकट्ठा करने के बजाय समाधान खोजता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Mindset"
+hi_category = "मानसिकता"
+
+[[quotes]]
+id = "q126"
+text = "The most beautiful achievements are those that bring happiness to others too."
+hi_text = "सबसे खूबसूरत उपलब्धियाँ वे होती हैं जो दूसरों के जीवन में भी खुशी लाती हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Achievement"
+hi_category = "उपलब्धि"
+
+[[quotes]]
+id = "q127"
+text = "Learn to appreciate the present while preparing wisely for the future."
+hi_text = "भविष्य की समझदारी से तैयारी करते हुए वर्तमान की सराहना करना भी सीखें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Present"
+hi_category = "वर्तमान"
+
+[[quotes]]
+id = "q128"
+text = "A respectful disagreement can teach more than an argument meant to win."
+hi_text = "सम्मान के साथ असहमति जताना जीतने के उद्देश्य से की गई बहस से अधिक सिखा सकता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Respect"
+hi_category = "सम्मान"
+
+[[quotes]]
+id = "q129"
+text = "The seeds of tomorrow's confidence are planted through today's actions."
+hi_text = "आने वाले कल के आत्मविश्वास के बीज आज के कार्यों से बोए जाते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Confidence"
+hi_category = "आत्मविश्वास"
+
+[[quotes]]
+id = "q130"
+text = "A peaceful evening begins with a day spent doing what truly matters."
+hi_text = "सुकून भरी शाम की शुरुआत ऐसे दिन से होती है जिसमें वास्तव में जरूरी काम किए गए हों।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Peace"
+hi_category = "शांति"
+
+[[quotes]]
+id = "q131"
+text = "Do not overlook the power of a simple thank you."
+hi_text = "एक साधारण धन्यवाद कहने की ताकत को कभी कम मत आंकिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Gratitude"
+hi_category = "आभार"
+
+[[quotes]]
+id = "q132"
+text = "A person becomes richer in experience whenever they step beyond their comfort zone."
+hi_text = "जब भी कोई व्यक्ति अपनी सहज सीमाओं से बाहर निकलता है, उसका अनुभव समृद्ध होता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Experience"
+hi_category = "अनुभव"
+
+[[quotes]]
+id = "q133"
+text = "The habit of reading gives your imagination places to travel."
+hi_text = "पढ़ने की आदत आपकी कल्पना को नई दुनियाओं की सैर करने का अवसर देती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Books"
+hi_category = "किताबें"
+
+[[quotes]]
+id = "q134"
+text = "A good question can open a door that a quick answer might close."
+hi_text = "एक अच्छा सवाल वह दरवाजा खोल सकता है जिसे जल्दबाजी में दिया गया जवाब बंद कर सकता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Curiosity"
+hi_category = "जिज्ञासा"
+
+[[quotes]]
+id = "q135"
+text = "The way you spend your free time gradually shapes your future."
+hi_text = "आप अपने खाली समय का उपयोग जिस तरह करते हैं, वही धीरे-धीरे आपके भविष्य को आकार देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Time"
+hi_category = "समय"
+
+[[quotes]]
+id = "q136"
+text = "Be a reason for someone's smile rather than a source of their worry."
+hi_text = "किसी की चिंता का कारण बनने के बजाय उसकी मुस्कान की वजह बनिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Kindness"
+hi_category = "दयालुता"
+
+[[quotes]]
+id = "q137"
+text = "A mature person understands that not every disagreement needs a response."
+hi_text = "परिपक्व व्यक्ति समझता है कि हर असहमति का जवाब देना जरूरी नहीं होता।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Maturity"
+hi_category = "परिपक्वता"
+
+[[quotes]]
+id = "q138"
+text = "A life without curiosity slowly loses its sense of discovery."
+hi_text = "जिज्ञासा के बिना जीवन धीरे-धीरे नई चीजें खोजने का उत्साह खो देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Discovery"
+hi_category = "खोज"
+
+[[quotes]]
+id = "q139"
+text = "The best way to earn respect is to show respect without expecting rewards."
+hi_text = "सम्मान पाने का सबसे अच्छा तरीका है बिना किसी लाभ की अपेक्षा किए दूसरों का सम्मान करना।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Respect"
+hi_category = "सम्मान"
+
+[[quotes]]
+id = "q140"
+text = "Your mindset determines whether a setback becomes a lesson or a limitation."
+hi_text = "आपकी सोच तय करती है कि कोई बाधा सीख बनेगी या आपकी सीमा।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Mindset"
+hi_category = "मानसिकता"
+
+[[quotes]]
+id = "q141"
+text = "A small act of responsibility can prevent a much bigger problem."
+hi_text = "जिम्मेदारी का एक छोटा सा कदम बहुत बड़ी समस्या को आने से रोक सकता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Responsibility"
+hi_category = "जिम्मेदारी"
+
+[[quotes]]
+id = "q142"
+text = "Do not let the noise of the world drown out the voice of your conscience."
+hi_text = "दुनिया के शोर को अपने विवेक की आवाज दबाने मत दीजिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Conscience"
+hi_category = "विवेक"
+
+[[quotes]]
+id = "q143"
+text = "A thoughtful pause can turn an ordinary reaction into a wise response."
+hi_text = "सोच-समझकर लिया गया एक ठहराव सामान्य प्रतिक्रिया को समझदारी भरे उत्तर में बदल सकता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Wisdom"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q144"
+text = "Good relationships are maintained through small efforts made regularly."
+hi_text = "अच्छे रिश्ते नियमित रूप से किए गए छोटे-छोटे प्रयासों से बने रहते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Relationships"
+hi_category = "रिश्ते"
+
+[[quotes]]
+id = "q145"
+text = "The greatest comfort is knowing that you have done your best honestly."
+hi_text = "सबसे बड़ा सुकून यह जानने में है कि आपने पूरी ईमानदारी से अपना सर्वश्रेष्ठ किया है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Satisfaction"
+hi_category = "संतुष्टि"
+
+[[quotes]]
+id = "q146"
+text = "A meaningful goal gives direction to effort and purpose to time."
+hi_text = "एक सार्थक लक्ष्य प्रयासों को दिशा और समय को उद्देश्य देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Goals"
+hi_category = "लक्ष्य"
+
+[[quotes]]
+id = "q147"
+text = "Never underestimate what can be achieved through cooperation and trust."
+hi_text = "सहयोग और विश्वास के माध्यम से हासिल की जा सकने वाली उपलब्धियों को कभी कम मत समझिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Teamwork"
+hi_category = "सामूहिक प्रयास"
+
+[[quotes]]
+id = "q148"
+text = "A beautiful character shines even when nobody is watching."
+hi_text = "सुंदर चरित्र तब भी चमकता है जब उसे देखने वाला कोई नहीं होता।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Character"
+hi_category = "चरित्र"
+
+[[quotes]]
+id = "q149"
+text = "The more you understand yourself, the better you understand your choices."
+hi_text = "आप खुद को जितना बेहतर समझते हैं, अपने फैसलों को भी उतनी ही अच्छी तरह समझ पाते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Self Awareness"
+hi_category = "आत्मबोध"
+
+[[quotes]]
+id = "q150"
+text = "Let your actions create the memories you wish to leave behind."
+hi_text = "अपने कार्यों से ऐसी यादें बनाइए जिन्हें आप दुनिया के लिए छोड़कर जाना चाहें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Legacy"
+hi_category = "विरासत"
+
+[[quotes]]
+id = "q151"
+text = "A patient listener often understands what hurried words fail to explain."
+hi_text = "धैर्य से सुनने वाला व्यक्ति अक्सर वह समझ लेता है जिसे जल्दबाजी में कहे गए शब्द नहीं समझा पाते।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Listening"
+hi_category = "श्रवण"
+
+[[quotes]]
+id = "q152"
+text = "The quality of your surroundings influences the quality of your thoughts."
+hi_text = "आपके आसपास का वातावरण आपके विचारों की गुणवत्ता को प्रभावित करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Environment"
+hi_category = "वातावरण"
+
+[[quotes]]
+id = "q153"
+text = "Choose principles that remain strong even when circumstances become difficult."
+hi_text = "ऐसे सिद्धांत अपनाइए जो कठिन परिस्थितियों में भी मजबूत बने रहें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Principles"
+hi_category = "सिद्धांत"
+
+[[quotes]]
+id = "q154"
+text = "A good beginning is useful, but a determined continuation makes the difference."
+hi_text = "अच्छी शुरुआत उपयोगी होती है, लेकिन दृढ़ता के साथ आगे बढ़ते रहना ही असली अंतर पैदा करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Determination"
+hi_category = "दृढ़ संकल्प"
+
+[[quotes]]
+id = "q155"
+text = "The habit of sharing knowledge makes learning valuable for everyone."
+hi_text = "ज्ञान बांटने की आदत सीखने को सभी के लिए मूल्यवान बना देती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Sharing"
+hi_category = "साझेदारी"
+
+[[quotes]]
+id = "q156"
+text = "Sometimes a different approach is all you need to solve an old problem."
+hi_text = "कभी-कभी किसी पुरानी समस्या को हल करने के लिए केवल एक अलग नजरिए की जरूरत होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Creativity"
+hi_category = "रचनात्मकता"
+
+[[quotes]]
+id = "q157"
+text = "Do not allow a lack of recognition to reduce the quality of your work."
+hi_text = "प्रशंसा न मिलने के कारण अपने काम की गुणवत्ता कम न होने दें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Dedication"
+hi_category = "समर्पण"
+
+[[quotes]]
+id = "q158"
+text = "The most valuable lessons often come from experiences we did not plan."
+hi_text = "सबसे मूल्यवान सीख अक्सर उन अनुभवों से मिलती है जिनकी हमने कभी योजना नहीं बनाई होती।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Lessons"
+hi_category = "सबक"
+
+[[quotes]]
+id = "q159"
+text = "A responsible citizen makes society better through everyday choices."
+hi_text = "एक जिम्मेदार नागरिक अपने रोजमर्रा के फैसलों से समाज को बेहतर बनाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Citizenship"
+hi_category = "नागरिकता"
+
+[[quotes]]
+id = "q160"
+text = "Give your dreams enough attention to turn them into practical plans."
+hi_text = "अपने सपनों को इतना समय और ध्यान दें कि वे वास्तविक योजनाओं में बदल सकें।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Dreams"
+hi_category = "सपने"
+
+[[quotes]]
+id = "q161"
+text = "A little humility makes knowledge more admirable and success more meaningful."
+hi_text = "थोड़ी सी विनम्रता ज्ञान को अधिक प्रशंसनीय और सफलता को अधिक सार्थक बना देती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Humility"
+hi_category = "विनम्रता"
+
+[[quotes]]
+id = "q162"
+text = "Protect your peace by learning which matters deserve your energy."
+hi_text = "यह समझकर अपने मन की शांति बनाए रखें कि किन बातों पर अपनी ऊर्जा लगाना जरूरी है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Peace"
+hi_category = "शांति"
+
+[[quotes]]
+id = "q163"
+text = "A thoughtful gift of time can mean more than an expensive present."
+hi_text = "समय का एक स्नेहपूर्ण उपहार किसी महंगे तोहफे से भी अधिक मायने रख सकता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Love"
+hi_category = "स्नेह"
+
+[[quotes]]
+id = "q164"
+text = "The strength of a community grows when people support one another."
+hi_text = "जब लोग एक-दूसरे का साथ देते हैं, तो पूरे समुदाय की ताकत बढ़ती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Community"
+hi_category = "समुदाय"
+
+[[quotes]]
+id = "q165"
+text = "A good decision is not always easy, but it should be guided by clear thinking."
+hi_text = "सही फैसला हमेशा आसान नहीं होता, लेकिन उसका आधार स्पष्ट सोच होनी चाहिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Decision Making"
+hi_category = "निर्णय"
+
+[[quotes]]
+id = "q166"
+text = "Do not wait for appreciation to recognize the worth of your own efforts."
+hi_text = "अपने प्रयासों का महत्व समझने के लिए दूसरों की प्रशंसा का इंतजार मत कीजिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Self Worth"
+hi_category = "आत्ममूल्य"
+
+[[quotes]]
+id = "q167"
+text = "A thoughtful use of technology should make life simpler, not more confusing."
+hi_text = "तकनीक का समझदारी से उपयोग जीवन को सरल बनाना चाहिए, अधिक उलझाना नहीं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Technology"
+hi_category = "तकनीक"
+
+[[quotes]]
+id = "q168"
+text = "The courage to admit you are wrong is the beginning of real improvement."
+hi_text = "अपनी गलती स्वीकार करने का साहस ही वास्तविक सुधार की शुरुआत है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Honesty"
+hi_category = "ईमानदारी"
+
+[[quotes]]
+id = "q169"
+text = "Every generation has a chance to leave the world a little more thoughtful."
+hi_text = "हर पीढ़ी के पास दुनिया को थोड़ा अधिक समझदार बनाने का अवसर होता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Society"
+hi_category = "समाज"
+
+[[quotes]]
+id = "q170"
+text = "A well-organized day creates more freedom for the things you enjoy."
+hi_text = "सुव्यवस्थित दिन आपको अपनी पसंद की चीजों के लिए अधिक समय और स्वतंत्रता देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Productivity"
+hi_category = "उत्पादकता"
+
+[[quotes]]
+id = "q171"
+text = "Do not confuse silence with weakness; sometimes it reflects deep understanding."
+hi_text = "मौन को कमजोरी मत समझिए; कभी-कभी यह गहरी समझ का संकेत होता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Silence"
+hi_category = "मौन"
+
+[[quotes]]
+id = "q172"
+text = "A good mentor helps you discover answers rather than simply giving instructions."
+hi_text = "एक अच्छा मार्गदर्शक केवल निर्देश नहीं देता, बल्कि आपको अपने उत्तर खोजने में मदद करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Guidance"
+hi_category = "मार्गदर्शन"
+
+[[quotes]]
+id = "q173"
+text = "The ability to begin with what you have is a valuable form of resourcefulness."
+hi_text = "जो साधन आपके पास हैं, उन्हीं से शुरुआत करना एक महत्वपूर्ण समझदारी है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Resourcefulness"
+hi_category = "संसाधनशीलता"
+
+[[quotes]]
+id = "q174"
+text = "A heart free from unnecessary jealousy has more room for genuine happiness."
+hi_text = "अनावश्यक ईर्ष्या से मुक्त मन में सच्ची खुशी के लिए अधिक जगह होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Contentment"
+hi_category = "संतोष"
+
+[[quotes]]
+id = "q175"
+text = "Your daily choices are building a reputation that words alone cannot create."
+hi_text = "आपके रोजाना के फैसले ऐसी पहचान बना रहे हैं जिसे केवल शब्दों से नहीं बनाया जा सकता।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Reputation"
+hi_category = "प्रतिष्ठा"
+
+[[quotes]]
+id = "q176"
+text = "A healthy friendship allows both people to grow without losing themselves."
+hi_text = "स्वस्थ मित्रता दोनों व्यक्तियों को अपनी पहचान बनाए रखते हुए आगे बढ़ने का अवसर देती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Friendship"
+hi_category = "मित्रता"
+
+[[quotes]]
+id = "q177"
+text = "Make room for reflection; understanding your experiences gives them greater value."
+hi_text = "आत्मचिंतन के लिए समय निकालें; अपने अनुभवों को समझने से उनका महत्व बढ़ जाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Reflection"
+hi_category = "आत्मचिंतन"
+
+[[quotes]]
+id = "q178"
+text = "A person who values nature understands that small actions matter."
+hi_text = "प्रकृति का महत्व समझने वाला व्यक्ति जानता है कि छोटे-छोटे कार्य भी मायने रखते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Nature"
+hi_category = "प्रकृति"
+
+[[quotes]]
+id = "q179"
+text = "The best conversations leave you with something meaningful to think about."
+hi_text = "सबसे अच्छी बातचीत वह होती है जो आपको सोचने के लिए कुछ सार्थक दे जाती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Conversation"
+hi_category = "बातचीत"
+
+[[quotes]]
+id = "q180"
+text = "Do not let convenience become a reason to ignore what is right."
+hi_text = "सुविधा को कभी सही काम की अनदेखी करने का बहाना मत बनने दीजिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Ethics"
+hi_category = "नैतिकता"
+
+[[quotes]]
+id = "q181"
+text = "A bright future begins with taking today's responsibilities seriously."
+hi_text = "उज्ज्वल भविष्य की शुरुआत आज की जिम्मेदारियों को गंभीरता से निभाने से होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Future"
+hi_category = "भविष्य"
+
+[[quotes]]
+id = "q182"
+text = "A person who respects differences helps create a more welcoming world."
+hi_text = "अलग-अलग विचारों और विविधताओं का सम्मान करने वाला व्यक्ति दुनिया को अधिक अपनापन भरा बनाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Diversity"
+hi_category = "विविधता"
+
+[[quotes]]
+id = "q183"
+text = "Sometimes the most important achievement is finding balance within yourself."
+hi_text = "कभी-कभी सबसे महत्वपूर्ण उपलब्धि अपने भीतर संतुलन स्थापित करना होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Balance"
+hi_category = "संतुलन"
+
+[[quotes]]
+id = "q184"
+text = "The value of knowledge increases when it helps solve real problems."
+hi_text = "ज्ञान का महत्व तब बढ़ जाता है जब वह वास्तविक समस्याओं को हल करने में काम आता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Knowledge"
+hi_category = "ज्ञान"
+
+[[quotes]]
+id = "q185"
+text = "A person who keeps their promises builds confidence in every relationship."
+hi_text = "अपने वादे निभाने वाला व्यक्ति हर रिश्ते में विश्वास पैदा करता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Trust"
+hi_category = "विश्वास"
+
+[[quotes]]
+id = "q186"
+text = "Let every new experience teach you something your comfort zone could not."
+hi_text = "हर नए अनुभव से कुछ ऐसा सीखें जो आपकी सहज दुनिया आपको नहीं सिखा सकती थी।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Learning"
+hi_category = "सीख"
+
+[[quotes]]
+id = "q187"
+text = "A generous attitude makes even simple moments more meaningful."
+hi_text = "उदार सोच साधारण पलों को भी अधिक अर्थपूर्ण बना देती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Generosity"
+hi_category = "उदारता"
+
+[[quotes]]
+id = "q188"
+text = "The habit of planning ahead gives you more control over unexpected situations."
+hi_text = "पहले से योजना बनाने की आदत आपको अचानक आने वाली परिस्थितियों से बेहतर तरीके से निपटने में मदद करती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Planning"
+hi_category = "योजना"
+
+[[quotes]]
+id = "q189"
+text = "A sincere smile can make a difficult interaction feel a little easier."
+hi_text = "एक सच्ची मुस्कान कठिन बातचीत को भी थोड़ा आसान बना सकती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Positivity"
+hi_category = "सकारात्मकता"
+
+[[quotes]]
+id = "q190"
+text = "True progress is visible when your understanding improves along with your achievements."
+hi_text = "वास्तविक प्रगति तब दिखाई देती है जब उपलब्धियों के साथ आपकी समझ भी बेहतर होती है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Progress"
+hi_category = "प्रगति"
+
+[[quotes]]
+id = "q191"
+text = "A thoughtful person leaves space for others to express their feelings."
+hi_text = "समझदार व्यक्ति दूसरों को अपनी भावनाएं व्यक्त करने के लिए पर्याप्त जगह देता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Empathy"
+hi_category = "सहानुभूति"
+
+[[quotes]]
+id = "q192"
+text = "Do not overlook the importance of maintaining promises made to yourself."
+hi_text = "खुद से किए गए वादों को निभाने के महत्व को नजरअंदाज मत कीजिए।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Commitment"
+hi_category = "प्रतिबद्धता"
+
+[[quotes]]
+id = "q193"
+text = "A better society is built when people take responsibility beyond their own interests."
+hi_text = "बेहतर समाज तब बनता है जब लोग अपने हितों से आगे बढ़कर भी जिम्मेदारी निभाते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Social Responsibility"
+hi_category = "सामाजिक जिम्मेदारी"
+
+[[quotes]]
+id = "q194"
+text = "The habit of observing carefully often reveals what hurried thinking misses."
+hi_text = "ध्यानपूर्वक देखने की आदत अक्सर उन बातों को सामने लाती है जिन्हें जल्दबाजी में सोचने वाला मन चूक जाता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Observation"
+hi_category = "अवलोकन"
+
+[[quotes]]
+id = "q195"
+text = "A meaningful life is created by choices that reflect your deepest values."
+hi_text = "सार्थक जीवन उन फैसलों से बनता है जो आपके सबसे गहरे मूल्यों को दर्शाते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Purpose"
+hi_category = "उद्देश्य"
+
+[[quotes]]
+id = "q196"
+text = "Give others the same patience you hope to receive during your difficult moments."
+hi_text = "दूसरों के साथ भी उतना ही धैर्य रखें जितने की उम्मीद आप अपने कठिन समय में करते हैं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Compassion"
+hi_category = "करुणा"
+
+[[quotes]]
+id = "q197"
+text = "A new perspective can turn an ordinary opportunity into an extraordinary possibility."
+hi_text = "एक नया नजरिया साधारण अवसर को भी असाधारण संभावना में बदल सकता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Perspective"
+hi_category = "नजरिया"
+
+[[quotes]]
+id = "q198"
+text = "The best use of success is to create opportunities for others."
+hi_text = "सफलता का सबसे अच्छा उपयोग दूसरों के लिए नए अवसर पैदा करना है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Leadership"
+hi_category = "नेतृत्व"
+
+[[quotes]]
+id = "q199"
+text = "A grateful person finds reasons to value life even on ordinary days."
+hi_text = "आभारी व्यक्ति साधारण दिनों में भी जीवन को महत्व देने के कारण खोज लेता है।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Gratitude"
+hi_category = "आभार"
+
+[[quotes]]
+id = "q200"
+text = "Build a life that reflects your values, not just the expectations of others."
+hi_text = "ऐसा जीवन बनाइए जो आपके मूल्यों को दर्शाए, केवल दूसरों की अपेक्षाओं को नहीं।"
+author = "Unknown"
+hi_author = "अज्ञात"
+category = "Authenticity"
+hi_category = "मौलिकता"
